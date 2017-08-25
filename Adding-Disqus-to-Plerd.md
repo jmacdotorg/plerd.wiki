@@ -64,19 +64,3 @@ In all the following steps, replace "SHORTNAME" in the code snippets with your b
 ## Step 4: Republish your site
 
 Run `plerdall`. Crossing your fingers while doing so is optional.
-
-You can add Disqus to your Plerd based blog by updating a couple of its template files.
-
-This information is current as of August 2017.
-
-## Step 1: Set up Disqus
-
-If you haven't already done so, go to disqus.com, create an account, and set up support there for your blog.
-
-## Step 2: Obtain your blog's Disqus "shortname".
-
-You chose a shortname for your blog when setting it up with Disqus. If you need to refresh your know
-
-You can also find the code by visiting the following URL, replacing "YOUR-WEBSITE-SHORTNAME" with the Disqus "shortname" of your website. (
-
-`https://YOUR-WEBSITE-SHORTNAME.disqus.com/admin/install/platforms/universalcode/`
